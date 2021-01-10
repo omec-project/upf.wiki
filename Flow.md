@@ -1,7 +1,7 @@
 0. Compile - intertwined with Docker at the moment. [docker_setup.sh](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/docker_setup.sh#L111)
-   - Dockerfile - different stages/images
-   - Makefile - targets - docker-build/push, output (artifacts from docker-build), pb (protobuf)
-   - build_bess.sh - add any external plugins
+   - [Dockerfile](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/Dockerfile) - different stages/images
+   - [Makefile](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/Makefile) - targets - docker-build/push, output (artifacts from docker-build), pb (protobuf)
+   - [build_bess.sh](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/build_bess.sh) - add any external plugins
 
 1. Bring up containers/processes - [docker_setup.sh](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/docker_setup.sh#L113-L200) or [upf-k8s.yaml](https://github.com/omec-project/upf-epc/blob/cf63b02b8fd98dc24acb8e302d718d620cfb7b6c/upf-k8s.yaml)
    - bessd - fastpath. Blank when it starts.
